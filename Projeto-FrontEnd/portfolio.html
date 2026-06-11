@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <link rel="stylesheet" href="css/nav-custom.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <title>Portfólio</title>
+
+    <style>
+        .swiper {
+            width: 90%;
+            height: 500px;
+
+        }
+
+        .swiper-slide {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            height: 400px;
+            object-fit: contain;
+        }
+
+        /* Botão enviar customizado */
+        .btn-enviar {
+            background-color: #3b5998;
+            color: white;
+            border: none;
+            padding: 8px 25px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+
+        .btn-enviar:hover {
+            background-color: #2d4373;
+            color: white;
+        }
+
+        .btn-voltar {
+            background: transparent;
+            color: #8a2be2;
+            border: 2px solid #4f6cff;
+            border-radius: 10px;
+            padding: 10px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        /* Hover */
+        .btn-voltar:hover {
+            background: linear-gradient(90deg, #4f6cff, #8a2be2);
+            color: white;
+            box-shadow: 0 0 20px rgba(106, 90, 255, 0.5);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Links de Navegação -->
+            <nav class="navbar nav-custom navbar-expand-lg py-4" style="background-color: #47b4e3;">
+                <div class="container-fluid">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav me-auto fs-5 fw-semibold mt-2">
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="home.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="portfolio.html">Portfólio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-white" href="contato.html">Contatos</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <h1 class="text-primary text-center mt-4 pt-5">Portfólio</h1>
+
+        <div class="swiper mySwiper w-75 mx-auto mt-5">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                    <img src="img/imagem1.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal1">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem2.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal2">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem3.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal3">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem4.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal4">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem5.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal5">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem6.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal6">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem7.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal7">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem8.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal8">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem9.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal9">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem10.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal10">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="img/imagem11.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal11">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+                   <div class="swiper-slide">
+                    <img src="img/imagem12.png" class="img-fluid rounded">
+                    <div class="carousel-caption d-flex justify-content-center">
+                        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modal12">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+
+            <div class="swiper-pagination"></div>
+
+        </div>
+
+        <div class="mt-3 text-center">
+            <button onclick="window.location.href='home.html'"
+                class="btn btn-voltar mt-3 btn button-voltar ">VOLTAR</button>
+        </div>
+
+    </div>
+
+    <!-- MODAL 1 -->
+    <div class="modal fade" id="modal1" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 1</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+                    <p>
+                        Tela de login simples feito em HTML e CSS para entrar em um plano de voo
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2 -->
+    <div class="modal fade" id="modal2" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 2</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                        Área de voo do piloto com informações importantes do piloto, aviões, planos de voo e clima
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3 -->
+    <div class="modal fade" id="modal3" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 3</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                        Tela de cadastro para um evento feita em HTML e CSS
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 4 -->
+    <div class="modal fade" id="modal4" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 4</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                        Manipulação de imagens em Bootstrap com diferentes formas, tamanhos e responsivas.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 5 -->
+    <div class="modal fade" id="modal5" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 5</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                        Tela simples feita para aplicativo mobile feita em Expo Go para compras, com algumas informações
+                        sobre marcas e categorias.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 6 -->
+    <div class="modal fade" id="modal6" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 6</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                        Sistema de Etnografia com requisitos funcionais e não-funcionais para o comportamento de um
+                        caixa eletrônico.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 7 -->
+    <div class="modal fade" id="modal7" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 7</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                        Caso de Uso sobre com um sistema bancário possivelmente funciona
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 8 -->
+    <div class="modal fade" id="modal8" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 8</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                        Baixa prototipagem feita no Excalidraw, usada para o rascunho de desenhos de telas de sitesb
+                        etc.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 9 -->
+    <div class="modal fade" id="modal9" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 9</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                        Média prototipagem feita no Figma com o mesmo intuito do anterior, seguido para visualizar o
+                        site de forma semi-funcional e com mais detalhes.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 10 -->
+    <div class="modal fade" id="modal10" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 10</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                        Projeto simples em Python integrado com banco de dados para uma quitanda fake, onde cadastra
+                        produtos e armaza-os em tabelas.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 11 -->
+    <div class="modal fade" id="modal11" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 11</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                       Painel de mesnagens em Bootstrap com três opções de modificação: Trocar título, Alterar uma mensagem e Destacar mensagem.
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+     <!-- MODAL 12 -->
+    <div class="modal fade" id="modal12" tabindex="-1">
+        <div class="modal-dialog modal-md modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Projeto 12</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+                </div>
+
+                <div class="modal-body text-center">
+
+                    <p>
+                       Painel de interação de eventos DOM, possibilitando ter ações com o mouse passando por cima, e ações com teclas e a alteração da cor de fundo. 
+                    </p>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+        const swiper = new Swiper(".mySwiper", {
+            effect: "effect",
+            grabCursor: true,
+
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+</body>
+
+</html>
